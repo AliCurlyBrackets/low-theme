@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>تواصل معنا | مكتب مصطفي القحطاني للمحاماة</title>
+    <meta
+      name="description"
+      content="تواصل معنا • مكتب مصطفي القحطاني للمحاماة والاستشارات القانونية في الرياض، المملكة العربية السعودية."
+    />
+    <link rel="icon" href="assets/logo-symbol.png" />
+    <link
+      rel="preload"
+      href="fonts/NotoKufiArabic-Bold.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <link rel="preload" href="assets/hero.webp" as="image" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      if (!matchMedia("(prefers-reduced-motion: reduce)").matches)
+        document.documentElement.classList.add("loading");
+    </script>
+    <script defer src="js/wow.min.js"></script>
+    <script defer src="js/main.js"></script>
+  </head>
+  <body data-page="contact">
+    <div class="loader" aria-hidden="true">
+      <img src="assets/logo-symbol.png" alt="" /><b>مصطفي القحطاني</b><i></i>
+    </div>
+    <a class="skip" href="#main">انتقل إلى المحتوى</a>
+    <div class="top">
+      <div class="wrap row">
+        <span>الرياض، المملكة العربية السعودية</span
+        ><span>الأحد إلى الخميس　 |　 ٩ صباحًا – ٥ مساءً</span>
+      </div>
+    </div>
+    <header>
+      <div class="wrap row">
+        <a class="brand" href="index.html"
+          ><img
+            src="assets/logo-symbol.png"
+            alt=""
+            width="50"
+            height="56"
+          /><span>مصطفي القحطاني<small>محامي بمحكمة النقض</small></span></a
+        >
+        <button
+          id="toggle"
+          aria-label="القائمة"
+          aria-controls="navigation"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="navigation" aria-label="القائمة الرئيسية">
+          <a href="index.html">الرئيسية</a>
+          <a href="about.html">من نحن</a>
+          <a href="services.html">خدماتنا</a>
+          <a href="blog.html">المدونة القانونية</a>
+          <a href="contact.html" aria-current="page">تواصل معنا</a>
+        </nav>
+        <a href="contact.html#request" class="btn"
+          >احجز استشارة
+          <svg
+            aria-hidden="true"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.65"
+          >
+            <path d="M21 12H3m7-7-7 7 7 7" /></svg
+        ></a>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div class="wrap">
+          <div class="hero-text">
+            <a href="index.html" class="crumb">الرئيسية</a>
+            <span class="sep">/</span> تواصل معنا
+            <h1>تواصل معنا</h1>
+            <p>رتّب موعدًا مع المكتب أو اطلب استشارة في أحد مجالات عملنا.</p>
+          </div>
+        </div>
+      </section>
+      <section class="wrap section split contact" id="request">
+        <div>
+          <span class="label">طلب موعد</span>
+          <h2>احجز استشارة قانونية</h2>
+          <p>اكتب وصفًا موجزًا دون أرقام هوية أو مستندات سرية.</p>
+          <form class="draft request">
+            <label
+              >الاسم الكامل<input
+                required
+                name="name"
+                autocomplete="name"
+                maxlength="80"
+            /></label>
+            <div class="fields">
+              <label
+                >رقم الجوال<input
+                  type="tel"
+                  name="phone"
+                  dir="ltr"
+                  autocomplete="tel"
+                  pattern="[+0-9٠-٩ ]{8,18}"
+                  required /></label
+              ><label
+                >البريد الإلكتروني<input
+                  type="email"
+                  name="email"
+                  dir="ltr"
+                  autocomplete="email"
+              /></label>
+            </div>
+            <label
+              >نوع الخدمة<select required name="service">
+                <option value="">اختر الخدمة</option>
+                <option value="criminal">القضايا الجنائية</option>
+                <option value="civil">القضايا المدنية</option>
+                <option value="companies">قانون الشركات</option>
+                <option value="contracts">العقود والاتفاقيات</option>
+                <option value="family">الأحوال الشخصية</option>
+                <option value="appeals">الطعن بالنقض</option>
+                <option value="other">استفسار عام</option>
+              </select></label
+            >
+            <label
+              >موضوع الاستشارة<textarea
+                rows="4"
+                name="message"
+                maxlength="700"
+                required
+              ></textarea>
+            </label>
+            <label class="consent"
+              ><input type="checkbox" required /> أوافق على التواصل معي بخصوص
+              هذا الطلب.</label
+            >
+            <button class="btn">إعداد طلب الاستشارة</button
+            ><output aria-live="polite"></output>
+          </form>
+        </div>
+        <div class="companion">
+          <img
+            src="assets/office.webp"
+            alt="صورة توضيحية لمكتب في الرياض"
+            loading="eager"
+          />
+          <div class="pad">
+            <h3>بيانات المكتب</h3>
+            <p>الرياض، المملكة العربية السعودية</p>
+            <p>الأحد إلى الخميس، ٩ صباحًا – ٥ مساءً</p>
+            <div id="channels"></div>
+            <small id="demo"
+              >نسخة تجريبية. بيانات الاتصال والموقع التفصيلي في انتظار اعتماد
+              المكتب. يمكنك إعداد نص الطلب ونسخه دون إرسال.</small
+            >
+          </div>
+        </div>
+      </section>
+      <section class="section wrap faq">
+        <h2>الأسئلة الشائعة</h2>
+        <details>
+          <summary>ما الذي أحتاج إليه قبل الاستشارة؟</summary>
+          <p>
+            حضّر ملخصًا للوقائع وأي مواعيد قريبة وقائمة بأسئلتك. انتظر تحديد
+            قناة مناسبة قبل مشاركة المستندات.
+          </p>
+        </details>
+        <details>
+          <summary>كيف أعرف تكلفة الخدمة؟</summary>
+          <p>
+            يتحدد عرض الأتعاب وفق حجم المستندات وطبيعة العمل المطلوب، ويعرض عليك
+            قبل بدء التكليف.
+          </p>
+        </details>
+        <details>
+          <summary>هل يمكن ترتيب استشارة عن بُعد؟</summary>
+          <p>
+            اذكر رغبتك في استشارة عن بُعد عند طلب الموعد ليتم تنسيق وسيلة
+            التواصل المناسبة.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <div>
+          <a class="brand" href="index.html"
+            ><img
+              src="assets/logo-symbol.png"
+              alt=""
+              width="50"
+              height="56"
+            /><span>مصطفي القحطاني<small>محامي بمحكمة النقض</small></span></a
+          >
+          <p>
+            مكتب للمحاماة والاستشارات القانونية يخدم الأفراد والشركات في الرياض.
+          </p>
+        </div>
+        <div>
+          <h3>المكتب</h3>
+          <a href="index.html">الرئيسية</a>
+          <a href="about.html">من نحن</a>
+          <a href="services.html">خدماتنا</a>
+          <a href="blog.html">المدونة القانونية</a>
+          <a href="contact.html">تواصل معنا</a>
+        </div>
+        <div>
+          <h3>خدماتنا</h3>
+          <a href="service-criminal.html">القضايا الجنائية</a>
+          <a href="service-civil.html">القضايا المدنية</a>
+          <a href="service-companies.html">قانون الشركات</a>
+          <a href="service-contracts.html">العقود والاتفاقيات</a>
+          <a href="service-family.html">الأحوال الشخصية</a>
+          <a href="service-appeals.html">الطعن بالنقض</a>
+        </div>
+        <div>
+          <h3>التواصل</h3>
+          الرياض، المملكة العربية السعودية<br />الأحد إلى الخميس<br />٩ صباحًا –
+          ٥ مساءً<br />
+          <a href="contact.html" class="link"
+            >تواصل معنا
+            <svg
+              aria-hidden="true"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+            >
+              <path d="M21 12H3m7-7-7 7 7 7" /></svg
+          ></a>
+        </div>
+      </div>
+      <div class="wrap copyright">
+        © ٢٠٢٦ مكتب مصطفي القحطاني للمحاماة والاستشارات القانونية
+      </div>
+    </footer>
+    <button class="up" hidden aria-label="العودة لأعلى الصفحة">↑</button>
+  </body>
+</html>
